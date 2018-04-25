@@ -1,1 +1,1 @@
-[A Sample Wiki Page](A Sample Wiki Page)
+[A Sample Wiki Page](https://github.com/jcrouser/CSC250/wiki/A-Sample-Wiki-Page)
