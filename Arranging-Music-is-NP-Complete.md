@@ -16,12 +16,12 @@ Many reductions showing NP completeness use gadgets, which are subsets of the or
 We can tackle the consonance constraint of arranging music, as mentioned above, by a reduction to 3SAT. Note that the assumption that P ≠ NP makes this problem not efficiently computable.
 
 
-### Figure 1. Example boolean formula for 3SAT
+Figure 1. Example boolean formula for 3SAT
+![](http://funkyimg.com/i/2G2MH.png)
  
+Figure 2. A consonance variable gadget.
 
-### Figure 2. A consonance variable gadget.
- 
-****Figure 3. An example clause. ****
+Figure 3. An example clause. 
 
 
 With our consonance constraint in mind, this problem can be shown to be NP-hard by a reduction from 3SAT. Recall that 3SAT is a boolean formula where clauses are ANDed together, where each clause consists of three literals ORed together (see Figure 1 for an example).
