@@ -1,4 +1,5 @@
-<!-- background: #b13ad0 -->
+<!-- background: #fff4e3 -->
+<!-- color: #2d2422 -->
 
 # Mastermind is NP-Complete
 ![](http://www.retroland.com/wp-content/uploads/2011/05/Mastermind.jpg)
