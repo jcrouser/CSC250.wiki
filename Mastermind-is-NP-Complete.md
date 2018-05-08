@@ -20,7 +20,7 @@ In this image, the code made by the codemaker is at the bottom, and red pegs are
 Image Reference: https://upload.wikimedia.org/wikipedia/commons/2/2d/Mastermind.jpg
 
 ## About the Problem
-Analyzing this problem has implications about the computation complexity of Mastermind and other, similar game like Mindsweeper and Man-Jongg. The authors pointed out that determining if MSP is unique is an computationally difficult as finding the solution to the puzzle itself. Puzzles that have a lot of unique solutions make puzzles interesting and versatile; it's why we love playing them so much. 
+Analyzing this problem has implications about the computation complexity of Mastermind and other, similar game like Mindsweeper and Mah-Jongg. The authors pointed out that determining if MSP is unique is an computationally difficult as finding the solution to the puzzle itself. Puzzles that have a lot of unique solutions make puzzles interesting and versatile; it's why we love playing them so much. 
 
 Our project focused on proving that the board game Mastermind is _NP_-Complete. More specifically, we’re looking at the **mastermind satisfiability problem (MSP)**; the satisfiability problem, as stated in the paper is, “a decision problem: given a set of guesses _G_ ⊆ _N_ and their corresponding scores, is there at least one valid solution?” In other words, we’re trying to determine if the problem is decidable in a certain number of guesses. _G_ is the set of all possible guesses with their scores, and _N_ is each single guess with its score.
 
