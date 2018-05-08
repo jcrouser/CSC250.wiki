@@ -15,10 +15,8 @@ We determine the complexity or “hardness” of arranging music when given two 
 Many reductions showing NP completeness use gadgets, which are subsets of the original problem used to simulate a different problem. Formally, for a reduction A ≤ B, the gadget is an instance of B used to simulate A. In a graph, a gadget can be a subgraph. We know that a problem is in NP if there is another problem in NP that we can reduce it to (as we learned in class). If we can prove that the various constraints to arranging music are in NP, then we can show that the computational complexity of arranging music is in NP. 
 We can tackle the consonance constraint of arranging music, as mentioned above, by a reduction to 3SAT. Note that the assumption that P ≠ NP makes this problem not efficiently computable.
 
-
 Figure 1. Example boolean formula for 3SAT
-![](http://funkyimg.com/i/2G2MH.png)
- 
+
 Figure 2. A consonance variable gadget.
 
 Figure 3. An example clause. 
@@ -28,7 +26,7 @@ With our consonance constraint in mind, this problem can be shown to be NP-hard 
 
 Our variable gadget of the consonance arrangement problem is formed by creating two parts per variable: the truth and the false. Figure 2 shows an example where the false part is the variable’s dissonance. Combining three variable gadgets allows us to create a clause gadget, as shown in Figure 3. Evaluating each variable gadget individually allows us to conclude that Figure 3 is a valid solution, as there are no dissonant notes played simultaneously. 
 
-
+![](http://funkyimg.com/i/2G2MJ.png)
 
 ### Figure 4. A score as a 3SAT reduction to a consonance arrangement problem.
 
