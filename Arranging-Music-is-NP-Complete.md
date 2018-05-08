@@ -1,16 +1,16 @@
 
 
-### Introduction
+# ### Introduction
 
 William S. Moses and Erik D. Demaine of MIT published a paper on the computational complexity of arranging music, which they show to be NP-complete. There are many mathematical questions that can be asked about music, like the edit distance between two songs (are they equivalent or do they merely resemble each other) or the optimal fingering of a guitar piece. This paper tackles the computational complexity for arranging music.  
 
 
-### Constraints 
+# ### Constraints 
 What exactly does it mean to “arrange” music? Arranging music means modifying a piece of music to fit within the constraints of a given instrument. This is important because it allows a piece of music originally written for a certain set of instruments to be played by another set of instruments. If you hear a pop song from the radio played on the piano or on the guitar, then that means it was arranged. A cappella groups arrange songs so that the instrumental parts can be articulated as vocal parts. Arranging music requires some slight modification because it is impossible for a song to be played exactly the same way after it has been arranged. As a result, there are certain “constraints” the arranger must work within. 
 We determine the complexity or “hardness” of arranging music when given two sets of constraints, specific and universal. Specific constraints represent limitations for the artist playing the arrangement, and as a result may be different for different instruments or different artists. These govern limitations such as how fast a series of notes can be played in a given time or the range of an instrument. For example, a violin only has 4 strings, so a maximum of 4 notes can be played at any given time, while a pianist can play 10 notes at a given time. Universal constraints represent the restrictions on arranging music in general. Such restrictions are used to represent desirable properties whenever arranging any song. For example, requiring that the arrangement be recognizable as the original piece is a necessary constraint. Without it, the listener wouldn’t be able to distinguish what song it is. There must be, for the majority of the song, harmonious intervals. This property is called “consonance,” which simplifies to the chords of the song being agreeable or pleasurable to listen to. 
 
 
-### The Proof 
+# ### The Proof 
 
 Many reductions showing NP completeness use gadgets, which are subsets of the original problem used to simulate a different problem. Formally, for a reduction A ≤ B, the gadget is an instance of B used to simulate A. In a graph, a gadget can be a subgraph. We know that a problem is in NP if there is another problem in NP that we can reduce it to (as we learned in class). If we can prove that the various constraints to arranging music are in NP, then we can show that the computational complexity of arranging music is in NP. 
 We can tackle the consonance constraint of arranging music, as mentioned above, by a reduction to 3SAT. Note that the assumption that P ≠ NP makes this problem not efficiently computable.
@@ -20,11 +20,9 @@ We can tackle the consonance constraint of arranging music, as mentioned above, 
 **Figure 1. Example boolean formula for 3SAT**
 
 ![](http://funkyimg.com/i/2G2N7.png)
-
 **Figure 2. A consonance variable gadget.**
 
 ![](http://funkyimg.com/i/2G2MH.png)
-
 **Figure 3. An example clause. **
 
 
