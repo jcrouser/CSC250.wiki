@@ -15,11 +15,12 @@ We determine the complexity or “hardness” of arranging music when given two 
 Many reductions showing NP completeness use gadgets, which are subsets of the original problem used to simulate a different problem. Formally, for a reduction A ≤ B, the gadget is an instance of B used to simulate A. In a graph, a gadget can be a subgraph. We know that a problem is in NP if there is another problem in NP that we can reduce it to (as we learned in class). If we can prove that the various constraints to arranging music are in NP, then we can show that the computational complexity of arranging music is in NP. 
 We can tackle the consonance constraint of arranging music, as mentioned above, by a reduction to 3SAT. Note that the assumption that P ≠ NP makes this problem not efficiently computable.
 
-Figure 1. Example boolean formula for 3SAT
+**Figure 1. Example boolean formula for 3SAT**
 
-Figure 2. A consonance variable gadget.
+**Figure 2. A consonance variable gadget.**
 
-Figure 3. An example clause. 
+![](http://funkyimg.com/i/2G2MH.png)
+**Figure 3. An example clause. **
 
 
 With our consonance constraint in mind, this problem can be shown to be NP-hard by a reduction from 3SAT. Recall that 3SAT is a boolean formula where clauses are ANDed together, where each clause consists of three literals ORed together (see Figure 1 for an example).
@@ -28,7 +29,7 @@ Our variable gadget of the consonance arrangement problem is formed by creating 
 
 ![](http://funkyimg.com/i/2G2MJ.png)
 
-### Figure 4. A score as a 3SAT reduction to a consonance arrangement problem.
+**Figure 4. A score as a 3SAT reduction to a consonance arrangement problem.**
 
 Figure 4 shows us an example 3SAT reduction to a consonance arrangement problem. Where the first four measures are the reduction from 3SAT (1 & 2 initialize the variable gadgets, 3 is the first clause, 4 is the second clause) and the last four measures are valid arrangements to our problem. With such a reduction from 3SAT, we have shown that the consonance arrangement problem is NP-hard. 
 
